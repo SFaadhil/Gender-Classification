@@ -1,0 +1,7 @@
+numpy
+pandas
+opencv-python
+tensorflow>=2.12
+ultralytics
+h5py
+requests
